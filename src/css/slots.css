@@ -10,8 +10,9 @@
     align-items: center;
     gap: var(--medium-gap);
     border-radius: 4px;
+    background-color: rgb(30, 30, 30);
 
-    border: 2px solid orange;
+    border: 2px solid white;
 }
 
 .slots {
@@ -19,6 +20,7 @@
     height: 700px;
     align-items: center;
     border-radius: 3px;
+    background-color: rgb(40, 40, 40);
 
-    border: 2px solid purple;
+    border: 2px solid rgb(80, 80, 80);
 }
