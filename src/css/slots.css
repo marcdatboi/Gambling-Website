@@ -1,0 +1,22 @@
+
+
+
+
+#slot-container {
+    margin: var(--medium-gap);
+    padding: var(--small-gap);
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--medium-gap);
+
+    border: 2px solid orange;
+}
+
+.slots {
+    width: 300px;
+    height: 700px;
+    align-items: center;
+
+    border: 2px solid purple;
+}
