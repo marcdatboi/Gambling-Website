@@ -6,10 +6,10 @@ import { runForDuration, getRandomInt } from "./helpers";
 
 function getAllImages() {
     const imagePaths: string[] = [
-        "../assets/images/damn.png",
-        "../assets/images/expear.png",
-        "../assets/images/microwaved-expie.png",
-        "../assets/images/pancake.png"
+        "src/assets/images/damn.png",
+        "src/assets/images/expear.png",
+        "src/assets/images/microwaved-expie.png",
+        "src/assets/images/pancake.png"
     ];
 
     return imagePaths;
